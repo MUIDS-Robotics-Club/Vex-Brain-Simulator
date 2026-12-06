@@ -12,11 +12,17 @@ Click the screen to touch it, so auto selectors and menus work too.
 ![Languages](https://img.shields.io/badge/runs-C%2B%2B%20%7C%20Python-2ea44f)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 
-### [▶ Open it in your browser](https://brinhan.github.io/Vex-Brain-Simulator/)
-
 <img src="docs/media/hero.png" alt="VEX Brain Simulator: C++ code in the editor on the left, a robot dashboard drawn on the virtual V5 Brain on the right" width="100%">
 
 </div>
+
+## About this fork
+
+This is the MUIDS Robotics Club fork of Brian Han's
+[VEX Brain Simulator](https://github.com/BrinHan/Vex-Brain-Simulator).
+
+It is maintained mainly for MUIDS use. The upstream project is still the place
+to go for the original simulator.
 
 ## Features
 
@@ -97,12 +103,10 @@ while True:
 
 ## Getting started
 
-**No install:** use the [web version](https://brinhan.github.io/Vex-Brain-Simulator/).
-
 **From source:** you need [Node.js](https://nodejs.org/) 18 or newer.
 
 ```bash
-git clone https://github.com/BrinHan/Vex-Brain-Simulator.git
+git clone https://github.com/MUIDS-Robotics-Club/Vex-Brain-Simulator.git
 cd Vex-Brain-Simulator
 npm install
 npm run dev
